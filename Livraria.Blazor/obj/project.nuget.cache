@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "ueCpL6wKY3s=",
+  "success": true,
+  "projectFilePath": "C:\\Repositorio-Lucas\\Projetos\\Livraria\\Livraria.Blazor\\Livraria.Blazor.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Windows 11\\.nuget\\packages\\microsoft.aspnetcore.app.internal.assets\\10.0.5\\microsoft.aspnetcore.app.internal.assets.10.0.5.nupkg.sha512"
+  ],
+  "logs": []
+}
