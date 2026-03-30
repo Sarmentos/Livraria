@@ -1,11 +1,68 @@
 {
   "version": 3,
   "targets": {
-    "net10.0": {}
+    "net10.0": {
+      "Microsoft.EntityFrameworkCore/11.0.0-preview.2.26159.112": {
+        "type": "package"
+      },
+      "Microsoft.EntityFrameworkCore.Sqlite/11.0.0-preview.2.26159.112": {
+        "type": "package"
+      },
+      "Livraria.Domain/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v10.0",
+        "compile": {
+          "bin/placeholder/Livraria.Domain.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/Livraria.Domain.dll": {}
+        }
+      }
+    }
   },
-  "libraries": {},
+  "libraries": {
+    "Microsoft.EntityFrameworkCore/11.0.0-preview.2.26159.112": {
+      "sha512": "WuJvcYPvg7c3/zwwX7Y5w5HBn+jdahDd8t8Qmo4j/UWP+EHcn6kHHIAKG7FFOJxKq7XwtTtFeNES81Mj11FPuQ==",
+      "type": "package",
+      "path": "microsoft.entityframeworkcore/11.0.0-preview.2.26159.112",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "Icon.png",
+        "PACKAGE.md",
+        "buildTransitive/net11.0/Microsoft.EntityFrameworkCore.props",
+        "lib/net11.0/Microsoft.EntityFrameworkCore.dll",
+        "lib/net11.0/Microsoft.EntityFrameworkCore.xml",
+        "microsoft.entityframeworkcore.11.0.0-preview.2.26159.112.nupkg.sha512",
+        "microsoft.entityframeworkcore.nuspec"
+      ]
+    },
+    "Microsoft.EntityFrameworkCore.Sqlite/11.0.0-preview.2.26159.112": {
+      "sha512": "5Rq4CCOMedsR+uVNa0Erx0qhI+Zg6hMJ1X3a0Bbpfyuj0ZQ74Ei7w7EAawuEY8uS6ofaLss962lKVoP8F+Xqkg==",
+      "type": "package",
+      "path": "microsoft.entityframeworkcore.sqlite/11.0.0-preview.2.26159.112",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "Icon.png",
+        "PACKAGE.md",
+        "lib/net11.0/_._",
+        "microsoft.entityframeworkcore.sqlite.11.0.0-preview.2.26159.112.nupkg.sha512",
+        "microsoft.entityframeworkcore.sqlite.nuspec"
+      ]
+    },
+    "Livraria.Domain/1.0.0": {
+      "type": "project",
+      "path": "../Livraria.Domain/Livraria.Domain.csproj",
+      "msbuildProject": "../Livraria.Domain/Livraria.Domain.csproj"
+    }
+  },
   "projectFileDependencyGroups": {
-    "net10.0": []
+    "net10.0": [
+      "Livraria.Domain >= 1.0.0",
+      "Microsoft.EntityFrameworkCore >= 11.0.0-preview.2.26159.112",
+      "Microsoft.EntityFrameworkCore.Sqlite >= 11.0.0-preview.2.26159.112"
+    ]
   },
   "packageFolders": {
     "C:\\Users\\Windows 11\\.nuget\\packages\\": {},
@@ -38,7 +95,11 @@
       "frameworks": {
         "net10.0": {
           "targetAlias": "net10.0",
-          "projectReferences": {}
+          "projectReferences": {
+            "C:\\Repositorio-Lucas\\Projetos\\Livraria\\Livraria.Domain\\Livraria.Domain.csproj": {
+              "projectPath": "C:\\Repositorio-Lucas\\Projetos\\Livraria\\Livraria.Domain\\Livraria.Domain.csproj"
+            }
+          }
         }
       },
       "warningProperties": {
@@ -56,6 +117,16 @@
     "frameworks": {
       "net10.0": {
         "targetAlias": "net10.0",
+        "dependencies": {
+          "Microsoft.EntityFrameworkCore": {
+            "target": "Package",
+            "version": "[11.0.0-preview.2.26159.112, )"
+          },
+          "Microsoft.EntityFrameworkCore.Sqlite": {
+            "target": "Package",
+            "version": "[11.0.0-preview.2.26159.112, )"
+          }
+        },
         "imports": [
           "net461",
           "net462",
@@ -349,5 +420,25 @@
         }
       }
     }
-  }
+  },
+  "logs": [
+    {
+      "code": "NU1202",
+      "level": "Error",
+      "message": "O pacote Microsoft.EntityFrameworkCore 11.0.0-preview.2.26159.112 não é compatível com net10.0 (.NETCoreApp,Version=v10.0). O pacote Microsoft.EntityFrameworkCore 11.0.0-preview.2.26159.112 dá suporte a: net11.0 (.NETCoreApp,Version=v11.0)",
+      "libraryId": "Microsoft.EntityFrameworkCore",
+      "targetGraphs": [
+        "net10.0"
+      ]
+    },
+    {
+      "code": "NU1202",
+      "level": "Error",
+      "message": "O pacote Microsoft.EntityFrameworkCore.Sqlite 11.0.0-preview.2.26159.112 não é compatível com net10.0 (.NETCoreApp,Version=v10.0). O pacote Microsoft.EntityFrameworkCore.Sqlite 11.0.0-preview.2.26159.112 dá suporte a: net11.0 (.NETCoreApp,Version=v11.0)",
+      "libraryId": "Microsoft.EntityFrameworkCore.Sqlite",
+      "targetGraphs": [
+        "net10.0"
+      ]
+    }
+  ]
 }

@@ -1,4 +1,5 @@
 using Livraria.Blazor.Components;
+using Livraria.CrossCut.Dependencies;
 
 var builder = WebApplication.CreateBuilder(args);
 
@@ -7,6 +8,9 @@ builder.Services.AddRazorComponents()
     .AddInteractiveServerComponents();
 
 var app = builder.Build();
+
+//registrar os serviços de infraestrutura
+builder.Services.AddInfrastructure(builder.Configuration);
 
 // Configure the HTTP request pipeline.
 if (!app.Environment.IsDevelopment())
